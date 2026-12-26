@@ -1,0 +1,7 @@
+name: 'Webfor Handler Pascuet 2024'
+type: module
+description: 'Creation du participant'
+package: Custom
+core_version_requirement: ^10
+dependencies:
+  - 'webform:webform'
